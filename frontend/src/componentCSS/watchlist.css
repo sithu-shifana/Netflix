@@ -1,0 +1,12 @@
+.watchlist-page {
+  min-height: 100vh;
+  background: black;
+  padding-top: 120px; /* important for navbar spacing */
+  padding-bottom: 40px;
+}
+
+.empty-message {
+  color: white;
+  padding-left: 40px;
+  font-size: 22px;
+}

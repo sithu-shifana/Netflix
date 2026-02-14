@@ -1,0 +1,97 @@
+.detail-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding-top: 100px;
+  color: white;
+}
+
+.detail-overlay {
+  background: rgba(0, 0, 0, 0.85);
+  min-height: 100vh;
+  padding: 60px;
+}
+
+.detail-content {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.detail-poster {
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.detail-info {
+  max-width: 650px;
+}
+
+.detail-info h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.detail-meta {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.detail-genres {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.detail-overview {
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.detail-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.play-btn {
+  background: white;
+  color: black;
+  padding: 10px 30px;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: #ddd;
+}
+
+.watchlist-btn {
+  background: #e50914;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.watchlist-btn:hover {
+  background: #b20710;
+}
+
+.watchlist-btn.remove {
+  background: green;
+}
+
+.watchlist-btn.remove:hover {
+  background: darkgreen;
+}
+
+.loading {
+  padding-top: 150px;
+  text-align: center;
+  font-size: 22px;
+}

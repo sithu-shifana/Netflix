@@ -1,0 +1,44 @@
+.row {
+  margin-left: 70px;
+  color: white;
+  padding-top: 35px;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  scroll-behavior: smooth;
+}
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.row-poster {
+  width: 230px;          /* adjust size */
+  aspect-ratio: 16 / 9;  /* Netflix-style ratio */
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+.row-poster:hover {
+  transform: scale(1.08);
+}
+
+.row-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #e5e5e5;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.movie-container{
+  margin-bottom: 140px;
+}
+
+.main-content{
+  padding-top: 40px;
+}

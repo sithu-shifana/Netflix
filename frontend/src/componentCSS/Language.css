@@ -1,0 +1,116 @@
+/* =========================
+   Page Layout
+========================= */
+
+.page {
+  background-color: #141414;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.main-content {
+  padding: 80px 4vw 40px;
+}
+
+/* =========================
+   Page Title
+========================= */
+
+.main-content h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   Language Filter Bar
+========================= */
+
+.language-filters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+
+  position: sticky;
+  top: 70px; /* below navbar */
+  z-index: 20;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 20, 20, 0.95),
+    rgba(20, 20, 20, 0.85),
+    rgba(20, 20, 20, 0)
+  );
+
+}
+
+/* =========================
+   Dropdown Styling
+========================= */
+
+.language-filters select {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 180px;
+
+  outline: none;
+  transition: border 0.2s ease, background-color 0.2s ease;
+}
+
+.language-filters select:hover {
+  border-color: #fff;
+}
+
+.language-filters select:focus {
+  border-color: #e50914;
+}
+
+/* Remove default arrow (optional – modern look) */
+.language-filters select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='white' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+/* =========================
+   Row spacing override
+========================= */
+
+/* Adds Netflix-like breathing room between rows */
+.movie-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 70px 16px 32px;
+  }
+
+  .main-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .language-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .language-filters select {
+    width: 100%;
+  }
+}

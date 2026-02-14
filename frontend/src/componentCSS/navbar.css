@@ -1,0 +1,97 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px ;
+  height: 70px;
+  background-color: transparent;   /* 👈 change here */
+  color: #e5e5e5;
+  font-size: 14px;
+  position: fixed;                 /* important */
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.black-bg {
+  background-color: #141414;
+}
+
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 28px;
+  font-weight: bold;
+  margin-right: 30px;
+}
+
+.logo {
+  width: 95px;
+}
+
+
+.nav-links {
+  font-weight: 490;  
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  color: white;
+}
+
+.nav-links .active {
+  color: white;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.active-link {
+  color: red;
+  font-weight: bold;
+}
+.nav-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  color: white; /* important */
+}
+
+.nav-icon {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.nav-icon:hover {
+  transform: scale(1.1);
+}
+.logout-btn{
+  background-color: #e50914;
+  padding: 8px;
+  color: white;
+  border-radius: 40px;
+}
